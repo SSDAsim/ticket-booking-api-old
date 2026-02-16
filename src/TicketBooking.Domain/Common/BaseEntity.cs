@@ -1,6 +1,6 @@
 ﻿namespace TicketBooking.Domain.Common
 {
-    public abstract class AuditableEntity
+    public abstract class BaseEntity
     {
         public DateTime CreatedAt { get; set; }
         public DateTime? ModifiedAt { get; set; }

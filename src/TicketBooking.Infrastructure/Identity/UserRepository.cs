@@ -1,10 +1,8 @@
 ﻿using Microsoft.EntityFrameworkCore;
-using TicketBooking.Domain.Entities;
-using TicketBooking.Domain.Interfaces;
-
+using TicketBooking.Domain.Identity;
 using TicketBooking.Infrastructure.Database;
 
-namespace TicketBooking.Infrastructure.Repositories;
+namespace TicketBooking.Infrastructure.Identity;
 
 public class UserRepository : IUserRepository
 {

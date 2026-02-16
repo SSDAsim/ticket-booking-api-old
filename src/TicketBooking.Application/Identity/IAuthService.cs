@@ -1,7 +1,7 @@
 ﻿using TicketBooking.Application.DTOs;
 
 
-namespace TicketBooking.Application.Interfaces;
+namespace TicketBooking.Application.Identity;
 
 public interface IAuthService
 {

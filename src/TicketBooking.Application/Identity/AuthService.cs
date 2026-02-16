@@ -1,10 +1,9 @@
 ﻿using TicketBooking.Application.DTOs;
-using TicketBooking.Application.Interfaces;
-using TicketBooking.Domain.Entities;
-using TicketBooking.Domain.Interfaces;
+using TicketBooking.Domain.Identity;
 
 
-namespace TicketBooking.Application.Services;
+
+namespace TicketBooking.Application.Identity;
 
 public class AuthService : IAuthService
 {

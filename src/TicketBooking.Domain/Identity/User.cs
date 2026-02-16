@@ -1,8 +1,8 @@
 ﻿using TicketBooking.Domain.Common;
 
-namespace TicketBooking.Domain.Entities;
+namespace TicketBooking.Domain.Identity;
 
-public class User : AuditableEntity
+public class User : BaseEntity
 {
     public long Id { get; set; }
 

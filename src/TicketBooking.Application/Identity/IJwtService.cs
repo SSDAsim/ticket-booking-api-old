@@ -1,6 +1,6 @@
-﻿using TicketBooking.Domain.Entities;
+﻿using TicketBooking.Domain.Identity;
 
-namespace TicketBooking.Application.Interfaces
+namespace TicketBooking.Application.Identity
 {
     public interface IJwtService
     {

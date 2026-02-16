@@ -1,6 +1,5 @@
-using TicketBooking.Infrastructure;
-using TicketBooking.Application;
-
+using TicketBooking.Infrastructure.Database;
+using TicketBooking.Infrastructure.Identity;
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
@@ -10,9 +9,10 @@ builder.Services.AddControllers();
 builder.Services.AddOpenApi();
 
 
-builder.Services 
-    .AddApplication()
-    .AddInfrastructure(builder.Configuration);
+builder.Services
+    .AddDatabaseModule(builder.Configuration)
+    .AddIdentityModule(builder.Configuration);
+    
 
 var app = builder.Build();
 

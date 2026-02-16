@@ -2,8 +2,8 @@
 using System.Security.Claims;
 using System.Text;
 using Microsoft.IdentityModel.Tokens;
-using TicketBooking.API.Modules.Identity.Entities;
-using TicketBooking.Application.Interfaces;
+using TicketBooking.Application.Identity;
+using TicketBooking.Domain.Identity;
 
 
 
@@ -43,8 +43,5 @@ public class JwtService :IJwtService
         return new JwtSecurityTokenHandler().WriteToken(token);
     }
 
-    public string GenerateToken(TicketBooking.Domain.Entities.User user)
-    {
-        throw new NotImplementedException();
-    }
+   
 }

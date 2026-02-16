@@ -1,6 +1,5 @@
 ﻿using Microsoft.Extensions.DependencyInjection;
-using TicketBooking.Application.Interfaces;
-using TicketBooking.Application.Services;
+using TicketBooking.Application.Identity;
 
 namespace TicketBooking.Application
 {

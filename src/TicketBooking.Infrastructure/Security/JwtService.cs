@@ -3,12 +3,12 @@ using System.Security.Claims;
 using System.Text;
 using Microsoft.Extensions.Configuration;
 using Microsoft.IdentityModel.Tokens;
-using TicketBooking.Application.Interfaces;
-using TicketBooking.Domain.Entities;
+using TicketBooking.Application.Identity;
+using TicketBooking.Domain.Identity;
 
 
 
-namespace TicketBookingApp.Infrastructure.Security;
+namespace TicketBooking.Infrastructure.Security;
 
 public class JwtService : IJwtService
 {

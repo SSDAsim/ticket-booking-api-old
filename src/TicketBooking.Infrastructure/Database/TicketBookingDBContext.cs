@@ -1,6 +1,6 @@
 ﻿using Microsoft.EntityFrameworkCore;
 using TicketBooking.Domain.Common;
-using TicketBooking.Domain.Entities;
+using TicketBooking.Domain.Identity;
 
 namespace TicketBooking.Infrastructure.Database;
 
@@ -16,12 +16,12 @@ public class TicketBookingDbContext : DbContext
     {
         var entries = ChangeTracker
             .Entries()
-            .Where(e => e.Entity is AuditableEntity &&
+            .Where(e => e.Entity is BaseEntity &&
                        (e.State == EntityState.Added || e.State == EntityState.Modified));
 
         foreach (var entry in entries)
         {
-            var entity = (AuditableEntity)entry.Entity;
+            var entity = (BaseEntity)entry.Entity;
 
             if (entry.State == EntityState.Added)
             {

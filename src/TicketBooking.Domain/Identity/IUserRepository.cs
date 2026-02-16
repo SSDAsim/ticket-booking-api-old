@@ -1,7 +1,4 @@
-﻿using TicketBooking.Domain.Entities;
-
-
-namespace TicketBooking.Domain.Interfaces;
+﻿namespace TicketBooking.Domain.Identity;
 
 public interface IUserRepository
 {
