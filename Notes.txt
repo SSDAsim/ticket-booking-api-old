@@ -1,0 +1,8 @@
+#16-02-2026
+------Dependency Graph (Correct Direction)-----------
+
+API → Application → Domain
+API → Infrastructure → Domain
+Application → Domain
+Infrastructure → Domain
+Domain → (Nothing)

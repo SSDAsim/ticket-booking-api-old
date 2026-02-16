@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/TicketBooking.API/TicketBooking.API.csproj" />
+    <Project Path="src/TicketBooking.Domain/TicketBooking.Domain.csproj" Id="33c5fa2d-8a45-4ebc-9cab-80190e250ff2" />
+    <Project Path="tests/TicketBooking.Tests/TicketBooking.Tests.csproj" Id="8f665be1-1594-4d74-9123-f6323ae62f4b" />
+    <Project Path="src/TicketBooking.Application/TicketBooking.Application.csproj" Id="c2bf1181-bc41-431a-aee0-59ac74f78e52" />
+    <Project Path="src/TicketBooking.Infrastructure/TicketBooking.Infrastructure.csproj" Id="29daa088-7074-4efa-b062-0e6120a75b59" />
+  </Folder>
+  <Folder Name="/tests/" />
+</Solution>
