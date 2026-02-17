@@ -1,8 +1,8 @@
 ﻿using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Metadata.Builders;
-using TicketBooking.Domain.Identity;
+using TicketBooking.Domain.Identity.Entity;
 
-namespace TicketBooking.Infrastructure.Identity
+namespace TicketBooking.Infrastructure.Identity.Configurations
 {
     public class UserConfiguration : IEntityTypeConfiguration<User>
     {

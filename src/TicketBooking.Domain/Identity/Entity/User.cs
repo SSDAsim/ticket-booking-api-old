@@ -1,6 +1,6 @@
 ﻿using TicketBooking.Domain.Common;
 
-namespace TicketBooking.Domain.Identity;
+namespace TicketBooking.Domain.Identity.Entity;
 
 public class User : BaseEntity
 {

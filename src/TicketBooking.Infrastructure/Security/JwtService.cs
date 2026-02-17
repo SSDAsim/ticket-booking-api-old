@@ -3,8 +3,8 @@ using System.Security.Claims;
 using System.Text;
 using Microsoft.Extensions.Configuration;
 using Microsoft.IdentityModel.Tokens;
-using TicketBooking.Application.Identity;
-using TicketBooking.Domain.Identity;
+using TicketBooking.Application.Identity.Interfaces;
+using TicketBooking.Domain.Identity.Entity;
 
 
 

@@ -1,5 +1,6 @@
 ﻿using Microsoft.EntityFrameworkCore;
-using TicketBooking.Domain.Identity;
+using TicketBooking.Domain.Identity.Entity;
+using TicketBooking.Domain.Identity.Repositories;
 using TicketBooking.Infrastructure.Database;
 
 namespace TicketBooking.Infrastructure.Identity;
@@ -24,4 +25,12 @@ public class UserRepository : IUserRepository
         _context.Users.Add(user);
         await _context.SaveChangesAsync();
     }
+
+    public async Task<User?> GetByIdAsync(long id)
+{
+    return await _context.Users
+        .FirstOrDefaultAsync(x => x.Id == id);
+}
+
+    
 }

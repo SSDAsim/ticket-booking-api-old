@@ -8,13 +8,33 @@
 
   <ItemGroup>
     <Compile Remove="Common\**" />
+    <Compile Remove="Configurations\**" />
+    <Compile Remove="Extensions\**" />
     <Compile Remove="Filters\**" />
+    <Compile Remove="Middlewares\**" />
+    <Compile Remove="Modules\**" />
+    <Compile Remove="Shared\**" />
     <Content Remove="Common\**" />
+    <Content Remove="Configurations\**" />
+    <Content Remove="Extensions\**" />
     <Content Remove="Filters\**" />
+    <Content Remove="Middlewares\**" />
+    <Content Remove="Modules\**" />
+    <Content Remove="Shared\**" />
     <EmbeddedResource Remove="Common\**" />
+    <EmbeddedResource Remove="Configurations\**" />
+    <EmbeddedResource Remove="Extensions\**" />
     <EmbeddedResource Remove="Filters\**" />
+    <EmbeddedResource Remove="Middlewares\**" />
+    <EmbeddedResource Remove="Modules\**" />
+    <EmbeddedResource Remove="Shared\**" />
     <None Remove="Common\**" />
+    <None Remove="Configurations\**" />
+    <None Remove="Extensions\**" />
     <None Remove="Filters\**" />
+    <None Remove="Middlewares\**" />
+    <None Remove="Modules\**" />
+    <None Remove="Shared\**" />
   </ItemGroup>
 
   <ItemGroup>
@@ -24,15 +44,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <Folder Include="Infrastructure\BackgroundJobs\" />
-    <Folder Include="Infrastructure\Caching\" />
-    <Folder Include="Infrastructure\ExternalServices\Email\" />
-    <Folder Include="Infrastructure\ExternalServices\Ompay\" />
-    <Folder Include="Infrastructure\ExternalServices\OpenAI\" />
-    <Folder Include="Infrastructure\ExternalServices\Quanika\" />
-    <Folder Include="Infrastructure\Logging\" />
-    <Folder Include="Infrastructure\Security\Authorization\" />
-    <Folder Include="Infrastructure\Security\Jwt\" />
+    <Folder Include="Controllers\" />
   </ItemGroup>
 
   <ItemGroup>

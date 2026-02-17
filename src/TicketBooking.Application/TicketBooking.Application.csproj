@@ -14,8 +14,4 @@
     <ProjectReference Include="..\TicketBooking.Domain\TicketBooking.Domain.csproj" />
   </ItemGroup>
 
-  <ItemGroup>
-    <Folder Include="Booking\" />
-  </ItemGroup>
-
 </Project>

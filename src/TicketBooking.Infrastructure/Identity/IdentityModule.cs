@@ -1,7 +1,8 @@
 ﻿using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 using TicketBooking.Application.Identity;
-using TicketBooking.Domain.Identity;
+using TicketBooking.Application.Identity.Interfaces;
+using TicketBooking.Domain.Identity.Repositories;
 using TicketBooking.Infrastructure.Security;
 
 namespace TicketBooking.Infrastructure.Identity

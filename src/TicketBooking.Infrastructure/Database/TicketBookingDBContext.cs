@@ -1,6 +1,6 @@
 ﻿using Microsoft.EntityFrameworkCore;
 using TicketBooking.Domain.Common;
-using TicketBooking.Domain.Identity;
+using TicketBooking.Domain.Identity.Entity;
 
 namespace TicketBooking.Infrastructure.Database;
 
@@ -36,6 +36,7 @@ public class TicketBookingDbContext : DbContext
     }
 
     public DbSet<User> Users => Set<User>();
+    public DbSet<RefreshToken> RefreshTokens => Set<RefreshToken>();
     #region Overrides
     protected override void OnModelCreating(ModelBuilder modelBuilder)
     {
