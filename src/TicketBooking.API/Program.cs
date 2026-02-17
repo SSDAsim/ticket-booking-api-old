@@ -13,13 +13,22 @@ builder.Services
     .AddDatabaseModule(builder.Configuration)
     .AddIdentityModule(builder.Configuration);
     
+// Add Swagger services
+builder.Services.AddEndpointsApiExplorer();
+builder.Services.AddSwaggerGen();
+
+builder.Services
+    .AddDatabaseModule(builder.Configuration)
+    .AddIdentityModule(builder.Configuration);
+
 
 var app = builder.Build();
 
 // Configure the HTTP request pipeline.
 if (app.Environment.IsDevelopment())
 {
-    app.MapOpenApi();
+    app.UseSwagger();
+    app.UseSwaggerUI();
 }
 
 app.UseHttpsRedirection();
