@@ -21,6 +21,9 @@ namespace TicketBooking.Infrastructure.Identity
 
             // Application service
             services.AddScoped<IAuthService, AuthService>();
+            // Refresh token service
+            services.AddScoped<IRefreshTokenRepository, RefreshTokenRepository>();
+            services.AddScoped<IRefreshTokenService, RefreshTokenService>();
 
             return services;
         }
