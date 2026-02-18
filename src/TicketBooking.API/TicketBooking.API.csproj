@@ -7,28 +7,24 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <Compile Remove="Common\**" />
     <Compile Remove="Configurations\**" />
     <Compile Remove="Extensions\**" />
     <Compile Remove="Filters\**" />
     <Compile Remove="Middlewares\**" />
     <Compile Remove="Modules\**" />
     <Compile Remove="Shared\**" />
-    <Content Remove="Common\**" />
     <Content Remove="Configurations\**" />
     <Content Remove="Extensions\**" />
     <Content Remove="Filters\**" />
     <Content Remove="Middlewares\**" />
     <Content Remove="Modules\**" />
     <Content Remove="Shared\**" />
-    <EmbeddedResource Remove="Common\**" />
     <EmbeddedResource Remove="Configurations\**" />
     <EmbeddedResource Remove="Extensions\**" />
     <EmbeddedResource Remove="Filters\**" />
     <EmbeddedResource Remove="Middlewares\**" />
     <EmbeddedResource Remove="Modules\**" />
     <EmbeddedResource Remove="Shared\**" />
-    <None Remove="Common\**" />
     <None Remove="Configurations\**" />
     <None Remove="Extensions\**" />
     <None Remove="Filters\**" />
@@ -41,12 +37,22 @@
     <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.3" />
     <PackageReference Include="Microsoft.EntityFrameworkCore" Version="10.0.3" />
     <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="10.0.3" />
+    <PackageReference Include="Serilog.AspNetCore" Version="10.0.0" />
+    <PackageReference Include="Serilog.Settings.Configuration" Version="10.0.0" />
+    <PackageReference Include="Serilog.Sinks.Async" Version="2.1.0" />
+    <PackageReference Include="Serilog.Sinks.Console" Version="6.1.1" />
+    <PackageReference Include="Serilog.Sinks.File" Version="7.0.0" />
+    <PackageReference Include="Serilog.Sinks.MSSqlServer" Version="9.0.3" />
     <PackageReference Include="Swashbuckle.AspNetCore" Version="10.1.3" />
   </ItemGroup>
 
   <ItemGroup>
     <ProjectReference Include="..\TicketBooking.Application\TicketBooking.Application.csproj" />
     <ProjectReference Include="..\TicketBooking.Infrastructure\TicketBooking.Infrastructure.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="logs\" />
   </ItemGroup>
 
 </Project>

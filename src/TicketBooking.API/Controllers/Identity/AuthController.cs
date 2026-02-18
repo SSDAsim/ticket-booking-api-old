@@ -27,11 +27,12 @@ public class AuthController : ControllerBase
     public async Task<IActionResult> ExternalLogin(
         [FromBody] ExternalLoginRequest request)
     {
-        _logger.LogInformation("External login attempt for {Email}", request.Email);
+        //  _logger.LogInformation("External login attempt for {Email}", request.Email);
 
-        var result = await _authService.ExternalLoginAsync(request);
+        //        var result = await _authService.ExternalLoginAsync(request);
+        throw new InvalidOperationException("Test system failure.");
 
-        return Ok(result);
+        // return Ok();
     }
 
     // POST: api/auth/refresh

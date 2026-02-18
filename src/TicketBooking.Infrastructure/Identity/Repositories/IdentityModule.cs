@@ -3,9 +3,10 @@ using Microsoft.Extensions.DependencyInjection;
 using TicketBooking.Application.Identity;
 using TicketBooking.Application.Identity.Interfaces;
 using TicketBooking.Domain.Identity.Repositories;
+using TicketBooking.Infrastructure.Identity.Queries;
 using TicketBooking.Infrastructure.Security;
 
-namespace TicketBooking.Infrastructure.Identity
+namespace TicketBooking.Infrastructure.Identity.Repositories
 {
     public static class IdentityModule
     {
@@ -15,6 +16,9 @@ namespace TicketBooking.Infrastructure.Identity
         {
             // Repository
             services.AddScoped<IUserRepository, UserRepository>();
+
+            //Queries
+            services.AddScoped<IUserQueries, UserQueries>();
 
             // JWT
             services.AddScoped<IJwtService, JwtService>();

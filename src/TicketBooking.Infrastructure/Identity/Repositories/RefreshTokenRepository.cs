@@ -3,7 +3,7 @@ using TicketBooking.Domain.Identity.Entity;
 using TicketBooking.Domain.Identity.Repositories;
 using TicketBooking.Infrastructure.Database;
 
-namespace TicketBooking.Infrastructure.Identity
+namespace TicketBooking.Infrastructure.Identity.Repositories
 {
     public class RefreshTokenRepository : IRefreshTokenRepository
     {
