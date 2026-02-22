@@ -9,31 +9,27 @@
   <ItemGroup>
     <Compile Remove="Configurations\**" />
     <Compile Remove="Extensions\**" />
-    <Compile Remove="Filters\**" />
     <Compile Remove="Middlewares\**" />
     <Compile Remove="Modules\**" />
     <Compile Remove="Shared\**" />
     <Content Remove="Configurations\**" />
     <Content Remove="Extensions\**" />
-    <Content Remove="Filters\**" />
     <Content Remove="Middlewares\**" />
     <Content Remove="Modules\**" />
     <Content Remove="Shared\**" />
     <EmbeddedResource Remove="Configurations\**" />
     <EmbeddedResource Remove="Extensions\**" />
-    <EmbeddedResource Remove="Filters\**" />
     <EmbeddedResource Remove="Middlewares\**" />
     <EmbeddedResource Remove="Modules\**" />
     <EmbeddedResource Remove="Shared\**" />
     <None Remove="Configurations\**" />
     <None Remove="Extensions\**" />
-    <None Remove="Filters\**" />
     <None Remove="Middlewares\**" />
     <None Remove="Modules\**" />
     <None Remove="Shared\**" />
   </ItemGroup>
 
-  <ItemGroup>
+  <ItemGroup>    
     <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.3" />
     <PackageReference Include="Microsoft.EntityFrameworkCore" Version="10.0.3" />
     <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="10.0.3" />

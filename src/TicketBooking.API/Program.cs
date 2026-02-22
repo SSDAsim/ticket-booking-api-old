@@ -2,6 +2,7 @@ using System.Collections.ObjectModel;
 using System.Data;
 using Serilog;
 using Serilog.Sinks.MSSqlServer;
+using TicketBooking.API.Filters;
 using TicketBooking.API.Middleware;
 using TicketBooking.Infrastructure.Database;
 using TicketBooking.Infrastructure.Identity.Repositories;
@@ -111,8 +112,10 @@ builder.Host.UseSerilog((context, services, loggerConfig) =>
 });
 
 // Add services to the container.
-
-builder.Services.AddControllers();
+builder.Services.AddControllers(options =>
+{
+    options.Filters.Add<ValidationFilter>();
+});
 
 builder.Services
     .AddDatabaseModule(builder.Configuration)

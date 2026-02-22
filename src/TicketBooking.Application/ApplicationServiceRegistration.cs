@@ -1,6 +1,10 @@
-﻿using Microsoft.Extensions.DependencyInjection;
+﻿using FluentValidation;
+using FluentValidation.AspNetCore;
+using Microsoft.AspNetCore.Mvc;
+using Microsoft.Extensions.DependencyInjection;
 using TicketBooking.Application.Identity;
 using TicketBooking.Application.Identity.Interfaces;
+using TicketBooking.Application.Identity.Validators;
 
 namespace TicketBooking.Application
 {
@@ -8,7 +12,16 @@ namespace TicketBooking.Application
     {
         public static IServiceCollection AddApplication(this IServiceCollection services)
         {
+
+            services.AddFluentValidationAutoValidation();
+            services.AddValidatorsFromAssemblyContaining<ExternalLoginRequestValidator>();
+
+            services.Configure<ApiBehaviorOptions>(options =>
+            {
+                options.SuppressModelStateInvalidFilter = true;
+            });
             services.AddScoped<IAuthService, AuthService>();
+
 
             return services;
         }
