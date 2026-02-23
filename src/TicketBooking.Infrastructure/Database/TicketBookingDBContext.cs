@@ -40,7 +40,7 @@ public class TicketBookingDbContext : DbContext
     #region Overrides
     protected override void OnModelCreating(ModelBuilder modelBuilder)
     {
-        modelBuilder.HasDefaultSchema("identity");
+        
         modelBuilder.ApplyConfigurationsFromAssembly(typeof(TicketBookingDbContext).Assembly);
         base.OnModelCreating(modelBuilder);
     }

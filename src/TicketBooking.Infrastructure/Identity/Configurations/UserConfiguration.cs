@@ -8,7 +8,7 @@ namespace TicketBooking.Infrastructure.Identity.Configurations
     {
         public void Configure(EntityTypeBuilder<User> builder)
         {
-            builder.ToTable("Users");
+            builder.ToTable("Users","identity");
 
             builder.HasKey(x => x.Id);
 
