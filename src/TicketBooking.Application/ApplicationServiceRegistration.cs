@@ -5,6 +5,7 @@ using Microsoft.Extensions.DependencyInjection;
 using TicketBooking.Application.Identity;
 using TicketBooking.Application.Identity.Interfaces;
 using TicketBooking.Application.Identity.Validators;
+using TicketBooking.Application.Booking.LoyaltyPoints.Validators;
 
 namespace TicketBooking.Application
 {
@@ -15,6 +16,7 @@ namespace TicketBooking.Application
 
             services.AddFluentValidationAutoValidation();
             services.AddValidatorsFromAssemblyContaining<ExternalLoginRequestValidator>();
+            services.AddValidatorsFromAssemblyContaining<AddLoyaltyPointsRequestValidator>();
 
             services.Configure<ApiBehaviorOptions>(options =>
             {

@@ -18,5 +18,5 @@ public class User : BaseEntity
 
     public string? ProviderId { get; set; }
 
-    
+
 }

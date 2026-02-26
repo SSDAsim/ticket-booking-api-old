@@ -1,4 +1,5 @@
 ﻿using Microsoft.EntityFrameworkCore;
+using TicketBooking.Domain.Booking.Entity;
 using TicketBooking.Domain.Common;
 using TicketBooking.Domain.Identity.Entity;
 
@@ -37,6 +38,9 @@ public class TicketBookingDbContext : DbContext
 
     public DbSet<User> Users => Set<User>();
     public DbSet<RefreshToken> RefreshTokens => Set<RefreshToken>();
+
+    // map LoyaltyPoints to the table
+    public DbSet<LoyaltyPoint> LoyaltyPoints => Set<LoyaltyPoint>();
     #region Overrides
     protected override void OnModelCreating(ModelBuilder modelBuilder)
     {

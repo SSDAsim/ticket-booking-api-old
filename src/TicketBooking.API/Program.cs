@@ -1,9 +1,15 @@
-using System.Collections.ObjectModel;
-using System.Data;
+using FluentValidation;
 using Serilog;
 using Serilog.Sinks.MSSqlServer;
+using System.Collections.ObjectModel;
+using System.Data;
 using TicketBooking.API.Filters;
 using TicketBooking.API.Middleware;
+using TicketBooking.Application.Booking.LoyaltyPoints;
+using TicketBooking.Application.Booking.LoyaltyPoints.Interfaces;
+using TicketBooking.Application.Booking.LoyaltyPoints.Validators;
+using TicketBooking.Domain.Booking.Repositories;
+using TicketBooking.Infrastructure.Booking.Repositories;
 using TicketBooking.Infrastructure.Database;
 using TicketBooking.Infrastructure.Identity.Repositories;
 var builder = WebApplication.CreateBuilder(args);
@@ -119,13 +125,14 @@ builder.Services.AddControllers(options =>
 
 builder.Services
     .AddDatabaseModule(builder.Configuration)
-    .AddIdentityModule(builder.Configuration);
+    .AddIdentityModule(builder.Configuration)
+    .AddBookingModule(builder.Configuration);
     
 // Add Swagger services
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
 
-
+builder.Services.AddValidatorsFromAssemblyContaining<AddLoyaltyPointsRequestValidator>();
 
 var app = builder.Build();
 
